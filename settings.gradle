@@ -1,6 +1,6 @@
-pluginManagement {{
-    repositories {{
+pluginManagement {
+    repositories {
         gradlePluginPortal()
-        maven {{ url = 'https://maven.minecraftforge.net/' }}
-    }}
-}}
+        maven { url = 'https://maven.minecraftforge.net/' }
+    }
+}

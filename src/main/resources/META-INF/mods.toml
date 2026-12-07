@@ -2,21 +2,19 @@ modLoader="javafml"
 loaderVersion="[52,)"
 license="All Rights Reserved"
 [[mods]]
-modId="mymod"
+modId="khnum"
 version="1.0.0"
-displayName="My Mod"
-description='''
-Сгенерировано Mod Workshop.
-'''
-[[dependencies.mymod]]
+displayName="Khnum Mod"
+description='''Стенды.'''
+[[dependencies.khnum]]
     modId="forge"
     mandatory=true
     versionRange="[52,)"
     ordering="NONE"
     side="BOTH"
-[[dependencies.mymod]]
+[[dependencies.khnum]]
     modId="minecraft"
     mandatory=true
-    versionRange="[1.21.1,1.22)"
+    versionRange="[1.21.1,)"
     ordering="NONE"
     side="BOTH"
