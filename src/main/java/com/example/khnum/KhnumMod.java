@@ -12,5 +12,6 @@ public class KhnumMod {
         IEventBus bus = context.getModEventBus();
         com.example.khnum.item.ModItems.ITEMS.register(bus);
         com.example.khnum.item.ModTabs.TABS.register(bus);
+        NetworkHandler.init(); // <-- Важно
     }
 }

@@ -11,5 +11,5 @@ public class ModItems {
         DeferredRegister.create(ForgeRegistries.ITEMS, KhnumMod.MODID);
 
     public static final RegistryObject<Item> STAND_ARROW = ITEMS.register("stand_arrow",
-        () -> new Item(new Item.Properties()));
+        () -> new StandArrowItem(new Item.Properties().stacksTo(1)));
 }
